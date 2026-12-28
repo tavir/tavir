@@ -1,6 +1,6 @@
 # TavIR QuickStart – készletjegyzék / Kit catalog
 
-[← TavIR GitHub](https://github.com/tavir) · [TavIR WebShop](https://shop.tavir.hu/termekkategoria/oktatokeszlet/) · [TavIR Edu](https://edutavir.hu/)
+[← TavIR GitHub](https://github.com/tavir) · [TavIR WebShop](https://shop.tavir.hu/termekkategoria/oktatokeszlet/) · [TavIR Edu](https://edu.tavir.hu/)
 
 **Ellenőrizve / Reviewed:** 2026-12-28
 

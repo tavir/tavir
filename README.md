@@ -6,7 +6,7 @@
 
 [🇭🇺 Magyar](#magyar) · [🇬🇧 English](#english)
 
-[🌐 TavIR](https://www.tavir.hu/) · [🛒 WebShop](https://shop.tavir.hu/) · [🎓 Edu](https://edutavir.hu/) · [💬 Fórum / Forum](https://forum.tavir.hu/)
+[🌐 TavIR](https://www.tavir.hu/) · [🛒 WebShop](https://shop.tavir.hu/) · [🎓 Edu](https://edu.tavir.hu/) · [💬 Fórum / Forum](https://forum.tavir.hu/)
 
 ## Magyar
 
@@ -19,7 +19,7 @@ A TavIR a mikrokontrollerek, az elektronika és a gyakorlati programozás világ
 | 60 nap alatt Arduino | `course-arduino-60-days` | TavIR Edu-ra költözik; [korábbi oktatóanyagok](https://www.tavir.hu/60_nap_arduino/) |
 | ESP32 WiFi IoT | `course-esp32-wifi-iot` | Előkészítés alatt |
 
-A tanfolyami repók a közzétett példakódokat tartalmazzák majd, fejezetenként rendezve. A leckék, a részletes magyarázatok és a tanfolyamhoz való hozzáférés helye a [TavIR Edu](https://edutavir.hu/).
+A tanfolyami repók a közzétett példakódokat tartalmazzák majd, fejezetenként rendezve. A leckék, a részletes magyarázatok és a tanfolyamhoz való hozzáférés helye a [TavIR Edu](https://edu.tavir.hu/).
 
 ### 📦 TavIR QuickStart – oktatókészletek
 
@@ -44,7 +44,7 @@ A modulok saját alkönyvtárban lesznek (sensors, displays, actuators, communic
 
 - **[TavIR](https://www.tavir.hu/):** műszaki cikkek, gyakorlati elektronikai tudástár.
 - **[TavIR WebShop](https://shop.tavir.hu/):** fejlesztőpanelek, készletek, modulok és alkatrészek.
-- **[TavIR Edu](https://edutavir.hu/):** épülő QuickStart és online tanfolyami felület.
+- **[TavIR Edu](https://edu.tavir.hu/):** épülő QuickStart és online tanfolyami felület.
 - **[TavIR Fórum](https://forum.tavir.hu/):** archív műszaki beszélgetések és tudásanyag.
 - **[TavIR Tools](https://github.com/tavir-tools):** WordPress-kiegészítők és általános szoftveres segédeszközök.
 
@@ -65,7 +65,7 @@ TavIR provides practical electronics and microcontroller resources, learning kit
 | Arduino in 60 Days | `course-arduino-60-days` | Moving to TavIR Edu; [existing learning resources](https://www.tavir.hu/60_nap_arduino/) |
 | ESP32 WiFi IoT | `course-esp32-wifi-iot` | In preparation |
 
-The course repositories will contain published example code organized by chapter. Lessons, detailed explanations and course access will be managed on [TavIR Edu](https://edutavir.hu/).
+The course repositories will contain published example code organized by chapter. Lessons, detailed explanations and course access will be managed on [TavIR Edu](https://edu.tavir.hu/).
 
 ### 📦 TavIR QuickStart – learning kits
 
@@ -90,7 +90,7 @@ Examples will be organized into sensors, displays, actuators, communication, sto
 
 - **[TavIR](https://www.tavir.hu/):** technical articles and practical electronics knowledge.
 - **[TavIR WebShop](https://shop.tavir.hu/):** development boards, kits, modules and components.
-- **[TavIR Edu](https://edutavir.hu/):** QuickStart and online course platform under development.
+- **[TavIR Edu](https://edu.tavir.hu/):** QuickStart and online course platform under development.
 - **[TavIR Forum](https://forum.tavir.hu/):** archived technical discussions and knowledge.
 - **[TavIR Tools](https://github.com/tavir-tools):** WordPress extensions and general software utilities.
 
